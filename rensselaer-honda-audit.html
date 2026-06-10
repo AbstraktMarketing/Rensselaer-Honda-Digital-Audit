@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Digital Health & Performance Assessment for Rensselaer Honda — site audit, competitor keyword-gap analysis, and recommended SEO solution.">
+<meta property="og:title" content="Rensselaer Honda — Digital Health & Performance Assessment">
+<meta property="og:description" content="Comprehensive SEO audit, competitor keyword-gap analysis, and recommended solution prepared by Abstrakt Marketing Group.">
+<meta property="og:type" content="article">
+<title>Rensselaer Honda — Digital Health & Performance Assessment</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --maroon: #7B1818;
+  --maroon-dark: #5A1010;
+  --maroon-light: #A83030;
+  --cream: #FAF7F2;
+  --white: #FFFFFF;
+  --charcoal: #1A1A1A;
+  --text: #2D2D2D;
+  --muted: #8A8A8A;
+  --light-gray: #F0EDEA;
+  --border: #E5E0DB;
+  --green: #1B7A3D;
+  --green-light: #E8F5E9;
+  --red: #C41E1E;
+  --red-light: #FFEBEE;
+  --amber: #D4920A;
+  --amber-light: #FFF8E1;
+  --blue: #1557B0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Barlow', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== COVER ===== */
+.cover {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+.cover-left {
+  background: linear-gradient(160deg, var(--maroon) 0%, var(--maroon-dark) 100%);
+  padding: 3.5rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+.cover-left .cover-logo {
+  flex-shrink: 0;
+}
+.cover-left .cover-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem 0;
+}
+.cover-left .cover-footer {
+  flex-shrink: 0;
+}
+.cover-left::before {
+  content: '';
+  position: absolute;
+  top: -20%;
+  right: -30%;
+  width: 80%;
+  height: 80%;
+  background: radial-gradient(circle, rgba(255,255,255,0.03) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.cover-left::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+}
+.cover-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 2rem;
+}
+.cover-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 0;
+  letter-spacing: -0.02em;
+}
+.cover-title span {
+  display: block;
+  font-weight: 300;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 1.25rem;
+  color: rgba(255,255,255,0.5);
+}
+.cover-divider {
+  width: 40px;
+  height: 2px;
+  background: rgba(255,255,255,0.3);
+  margin: 0 0 1rem 0;
+}
+.cover-client {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--white);
+}
+.cover-url {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.4);
+  margin-top: 0.2rem;
+}
+.cover-right {
+  padding: 2.5rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  gap: 1rem;
+  min-width: 0; /* allow children to shrink below their intrinsic width */
+}
+.cover-right > .summary-card {
+  width: 100%;
+  max-width: 560px;
+  align-self: center;
+}
+.cover-right .summary-card { padding: 1.25rem 1.4rem; }
+.cover-right .summary-card h3 { margin-bottom: 0.85rem; }
+
+/* ===== COVER AUDIT-SUMMARY TABLE ===== */
+.audit-grid {
+  display: grid;
+  grid-template-columns: auto 1fr auto 1fr;
+  column-gap: 1.25rem;
+  row-gap: 0.55rem;
+  font-size: 0.85rem;
+  align-items: baseline;
+}
+.audit-grid .ag-label { font-weight: 600; color: var(--text); white-space: nowrap; }
+.audit-grid .ag-value { font-weight: 800; color: var(--text); white-space: nowrap; }
+.audit-grid .ag-value.accent { color: var(--red); }
+.audit-grid .ag-value.warn   { color: var(--amber); }
+
+/* ===== COVER OPPORTUNITIES ===== */
+.cover-right .opportunity-list li { font-size: 0.82rem; padding-left: 1.1rem; }
+
+/* ===== COVER COMPETITORS ===== */
+.comp-body {
+  display: grid;
+  grid-template-columns: 132px 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+.comp-pie { width: 132px; height: 132px; }
+.comp-pie .pie-label {
+  font-size: 4.2px;
+  font-weight: 800;
+  fill: #fff;
+  text-anchor: middle;
+  dominant-baseline: central;
+  font-family: inherit;
+}
+.comp-legend {
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap: 1.25rem;
+  row-gap: 0.35rem;
+  font-size: 0.82rem;
+  align-items: center;
+  justify-content: start;
+}
+.comp-legend .cl-name { font-weight: 700; }
+.comp-legend .cl-pct  { color: var(--muted); font-weight: 600; }
+.comp-legend .cl-beyers    { color: var(--maroon); }
+.comp-legend .cl-stcharles { color: #2E8B3A; }
+.comp-legend .cl-liese     { color: #1976D2; }
+.comp-legend .cl-upick     { color: #E67E00; }
+.comp-legend .cl-millman   { color: #757575; }
+.summary-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.summary-card h3 {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--maroon);
+  margin-bottom: 1rem;
+}
+.metrics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.75rem;
+}
+.metric {
+  text-align: center;
+}
+.metric-value {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.metric-label {
+  font-size: 0.7rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.metric-value.danger { color: var(--red); }
+.metric-value.warning { color: var(--amber); }
+.metric-value.success { color: var(--green); }
+.metric-value.neutral { color: var(--charcoal); }
+
+.opportunity-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.opportunity-list li {
+  font-size: 0.85rem;
+  color: var(--text);
+  padding-left: 1.2rem;
+  position: relative;
+}
+.opportunity-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--maroon);
+  font-weight: 700;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 4rem 3rem;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--maroon);
+}
+.section-number {
+  width: 36px;
+  height: 36px;
+  background: var(--maroon);
+  color: var(--white);
+  font-weight: 800;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--charcoal);
+  letter-spacing: -0.01em;
+}
+
+/* ===== CARDS ===== */
+.card-grid {
+  display: grid;
+  gap: 1rem;
+}
+.card-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.card-grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
+.card-grid.cols-2 { grid-template-columns: 1fr 1fr; }
+.card-grid.cols-2-1 { grid-template-columns: 2fr 1fr; }
+.card-grid.cols-1-2 { grid-template-columns: 1fr 2fr; }
+
+.card {
+  background: var(--white);
+  border-radius: 10px;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+  position: relative;
+  overflow: hidden;
+}
+.card.span-2 { grid-column: span 2; }
+.card.span-3 { grid-column: span 3; }
+.card.span-4 { grid-column: span 4; }
+
+.card-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.card-label .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.dot.green { background: var(--green); }
+.dot.red { background: var(--red); }
+.dot.amber { background: var(--amber); }
+.dot.blue { background: var(--blue); }
+
+.big-stat {
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.big-stat.sm { font-size: 2rem; }
+.big-stat + .stat-sub {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 0.25rem;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  letter-spacing: 0.03em;
+}
+.badge.green { background: var(--green-light); color: var(--green); }
+.badge.red { background: var(--red-light); color: var(--red); }
+.badge.amber { background: var(--amber-light); color: var(--amber); }
+
+/* ===== TABLES ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+table th {
+  background: var(--maroon);
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+}
+table td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+table tr:nth-child(even) td { background: var(--light-gray); }
+table tr.highlight td { background: #FFF3F3; font-weight: 600; color: var(--maroon); }
+
+/* ===== ISSUES LIST ===== */
+.issue-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  font-size: 0.82rem;
+  border-bottom: 1px solid var(--light-gray);
+}
+.issue-item:last-child { border-bottom: none; }
+.issue-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.6rem;
+  font-weight: 800;
+  color: var(--white);
+  margin-top: 1px;
+}
+.issue-icon.error { background: var(--red); }
+.issue-icon.warn { background: var(--amber); }
+
+/* ===== HEADER STRUCTURE ===== */
+.header-tree {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  line-height: 2;
+}
+.header-tree .tag { font-weight: 600; }
+.header-tree .h1 { color: var(--maroon); }
+.header-tree .h2 { color: var(--blue); }
+.header-tree .h4 { color: var(--muted); }
+.header-tree .indent { padding-left: 1.5rem; }
+
+/* ===== GAP HERO ===== */
+.gap-hero {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.gap-hero-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.gap-hero-card .number {
+  font-size: 4rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.gap-hero-card .label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--charcoal);
+  margin-top: 0.25rem;
+}
+.gap-hero-card .sub {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 0.25rem;
+}
+
+/* ===== RANK BAR ===== */
+.rank-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 0.4rem;
+  font-size: 0.85rem;
+}
+.rank-bar .name { flex: 1; font-weight: 500; }
+.rank-bar .score { font-weight: 800; font-size: 0.95rem; }
+.rank-bar.winner { background: var(--green-light); }
+.rank-bar.loser { background: var(--red-light); }
+.rank-bar.neutral { background: var(--light-gray); }
+
+/* ===== 3 COLUMN PLAN ===== */
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.plan-card {
+  background: var(--white);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.plan-card-header {
+  background: var(--maroon);
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.plan-card-header .step {
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.4);
+}
+.plan-card-header .step-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.plan-card-body {
+  padding: 1.25rem;
+}
+.plan-card-body h4 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--maroon);
+  margin-bottom: 0.75rem;
+}
+.plan-card-body ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.plan-card-body li {
+  font-size: 0.8rem;
+  color: var(--text);
+  padding-left: 1rem;
+  position: relative;
+}
+.plan-card-body li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--maroon);
+  font-weight: 700;
+}
+.plan-card-body .callout {
+  font-size: 0.75rem;
+  color: var(--maroon);
+  font-style: italic;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+/* ===== DIVIDER ===== */
+.full-divider {
+  height: 4px;
+  background: linear-gradient(90deg, var(--maroon), var(--maroon-light), var(--maroon));
+  margin: 0;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-bar {
+  height: 6px;
+  background: var(--light-gray);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+.progress-bar .fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.6s ease;
+}
+
+/* ===== TRAFFIC SHARE ===== */
+.share-bar {
+  display: flex;
+  height: 28px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 0.75rem 0;
+}
+.share-bar > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: white;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .cover { grid-template-columns: 1fr; }
+  .card-grid.cols-3, .card-grid.cols-4 { grid-template-columns: 1fr 1fr; }
+  .card-grid.cols-2-1, .card-grid.cols-1-2 { grid-template-columns: 1fr; }
+  .gap-hero, .plan-grid { grid-template-columns: 1fr; }
+  .cover-title { font-size: 2.2rem; }
+  section { padding: 2rem 1.5rem; }
+  .score-layout { grid-template-columns: 1fr !important; }
+}
+
+/* ===== PRINT ===== */
+@media print {
+  body { background: white; }
+  .cover { min-height: auto; page-break-after: always; }
+  section { page-break-inside: avoid; padding: 2rem 1rem; }
+  .full-divider { height: 2px; }
+  .card, .gap-hero-card, .plan-card, .summary-card { box-shadow: none; border: 1px solid #ddd; animation: none; }
+  .share-bar > div { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  table th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .progress-bar .fill { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* ===== ANIMATIONS ===== */
+.card, .gap-hero-card, .plan-card, .summary-card {
+  /* no animation — cleaner for long-scroll professional reports */
+}
+
+/* ===== LOGO ===== */
+.amg-logo {
+  background-image: url("data:image/png;base64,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");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: left center;
+  display: block;
+}
+</style>
+</head>
+<body>
+
+<!-- ===== COVER ===== -->
+<div class="cover">
+  <div class="cover-left">
+    <div class="cover-logo"><div class="amg-logo" style="width:180px;height:48px"></div></div>
+    <div class="cover-content">
+      <h1 class="cover-title">
+        Digital Health &amp;<br>Performance<br>Assessment
+        <span>Keyword Gap Analysis + Recommended Solution</span>
+      </h1>
+    </div>
+    <div class="cover-footer">
+      <div class="cover-divider"></div>
+      <div class="cover-client">Rensselaer Honda</div>
+      <div class="cover-url">rensselaerhonda.com &middot; New &amp; Used Honda Dealer &middot; Troy, NY (Capital Region)</div>
+    </div>
+  </div>
+  <div class="cover-right">
+    <div class="summary-card">
+      <h3>Audit Summary</h3>
+      <div class="audit-grid">
+        <span class="ag-label">Site Health:</span>
+        <span class="ag-value warn">72%</span>
+        <span class="ag-label">Authority Score:</span>
+        <span class="ag-value warn">22</span>
+        <span class="ag-label">Keywords:</span>
+        <span class="ag-value">~1,900</span>
+        <span class="ag-label">Branded Traffic:</span>
+        <span class="ag-value warn">~60%</span>
+        <span class="ag-label">Organic Traffic:</span>
+        <span class="ag-value warn">~3,000/mo</span>
+        <span class="ag-label">Reviews:</span>
+        <span class="ag-value">4.8 (2,496)</span>
+      </div>
+    </div>
+    <div class="summary-card">
+      <h3>Biggest Opportunities</h3>
+      <ul class="opportunity-list">
+        <li>#1 for your own name, but <strong>#21 for "albany honda"</strong> (1,600/mo) &mdash; Mohawk owns it</li>
+        <li>Mohawk Honda ranks for <strong>4.1x the keywords</strong> (6,198 vs 1,495); only 50 of yours hit Google's top 3</li>
+        <li>4.8&#9733; / 2,496 reviews &mdash; an elite reputation not translating into Albany search visibility</li>
+        <li>165 site errors, an 8.28&nbsp;MB / 36s load, Bing &amp; Apple listings missing, a wrong-business citation live</li>
+      </ul>
+    </div>
+    <div class="summary-card">
+      <h3>Capital Region Honda &mdash; Keyword Footprint Share</h3>
+      <div class="comp-body">
+        <svg class="comp-pie" viewBox="-25 -25 50 50" aria-label="Keyword footprint share pie chart">
+          <circle r="15.9155" fill="#fff"></circle>
+          <g transform="rotate(-90)" fill="none" stroke-width="31.831">
+            <circle r="15.9155" stroke="#7B1818" stroke-dasharray="48.4 51.6" stroke-dashoffset="0"></circle>
+            <circle r="15.9155" stroke="#2E8B3A" stroke-dasharray="17.9 82.1" stroke-dashoffset="-48.4"></circle>
+            <circle r="15.9155" stroke="#E67E00" stroke-dasharray="12.5 87.5" stroke-dashoffset="-66.3"></circle>
+            <circle r="15.9155" stroke="#1976D2" stroke-dasharray="11.7 88.3" stroke-dashoffset="-78.8"></circle>
+            <circle r="15.9155" stroke="#757575" stroke-dasharray="9.5 90.5" stroke-dashoffset="-90.5"></circle>
+          </g>
+        </svg>
+        <div class="comp-legend">
+          <span class="cl-name" style="color:#7B1818">Mohawk Honda</span><span class="cl-pct">48.4%</span>
+          <span class="cl-name" style="color:#2E8B3A">Keeler Honda</span><span class="cl-pct">17.9%</span>
+          <span class="cl-name" style="color:#E67E00">Saratoga Honda</span><span class="cl-pct">12.5%</span>
+          <span class="cl-name" style="color:#1976D2">Rensselaer (You)</span><span class="cl-pct">11.7%</span>
+          <span class="cl-name" style="color:#757575">Lia of Albany</span><span class="cl-pct">9.5%</span>
+        </div>
+      </div>
+      <div style="font-size:0.72rem;color:var(--muted);margin-top:0.85rem;font-style:italic">Share of all organic keywords ranked by the five Capital Region Honda dealers (Semrush, Jun 2026).</div>
+    </div>
+  </div>
+</div>
+
+<div class="full-divider"></div>
+
+<!-- ===== ABSTRAKT CREDIBILITY BAR ===== -->
+<div style="background:var(--charcoal);padding:1.5rem 3rem">
+  <div style="max-width:1300px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+    <div style="text-align:center;flex:1;min-width:120px"><div style="font-size:1.4rem;font-weight:800;color:var(--white)">2,000+</div><div style="font-size:0.65rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:0.08em">Active Clients</div></div>
+    <div style="text-align:center;flex:1;min-width:120px"><div style="font-size:1.4rem;font-weight:800;color:var(--white)">$1B+</div><div style="font-size:0.65rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:0.08em">Revenue Generated</div></div>
+    <div style="text-align:center;flex:1;min-width:120px"><div style="font-size:1.4rem;font-weight:800;color:var(--white)">3.55x</div><div style="font-size:0.65rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:0.08em">Avg. ROI</div></div>
+    <div style="text-align:center;flex:1;min-width:120px"><div style="font-size:1.4rem;font-weight:800;color:var(--white)">200+</div><div style="font-size:0.65rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:0.08em">Awards</div></div>
+    <div style="text-align:center;flex:1;min-width:120px"><div style="font-size:1.4rem;font-weight:800;color:var(--white)">Inc. 5000</div><div style="font-size:0.65rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:0.08em">10x Honoree</div></div>
+    <div style="text-align:center;flex:1;min-width:120px"><div style="font-size:1.4rem;font-weight:800;color:var(--white)">100K+</div><div style="font-size:0.65rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:0.08em">Appointments / Year</div></div>
+  </div>
+</div>
+
+<!-- ===== OVERALL SCORE ===== -->
+<section>
+  <div class="section-header">
+    <div class="section-number" style="background:var(--charcoal)">&#9733;</div>
+    <h2 class="section-title">Digital Health Score</h2>
+  </div>
+  <div class="score-layout" style="display:grid;grid-template-columns:280px 1fr;gap:2rem;align-items:start">
+    <div class="card" style="text-align:center;padding:2rem">
+      <div style="position:relative;width:180px;height:180px;margin:0 auto 1rem">
+        <svg viewBox="0 0 120 120" style="transform:rotate(-90deg)">
+          <circle cx="60" cy="60" r="52" fill="none" stroke="#E5E0DB" stroke-width="10"/>
+          <circle cx="60" cy="60" r="52" fill="none" stroke="#D4920A" stroke-width="10" stroke-dasharray="327" stroke-dashoffset="147" stroke-linecap="round"/>
+        </svg>
+        <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center">
+          <div style="font-size:3rem;font-weight:900;color:var(--amber);line-height:1">55</div>
+          <div style="font-size:0.75rem;color:var(--muted);font-weight:600">out of 100</div>
+        </div>
+      </div>
+      <div style="font-size:1.05rem;font-weight:800;color:var(--amber)">NEEDS WORK</div>
+      <div style="font-size:0.75rem;color:var(--muted);margin-top:0.25rem">Strong reputation, untapped reach. The<br>store is great &mdash; the website isn't selling it.</div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem">
+      <div class="card" style="padding:1rem 1.25rem"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem"><div><div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Site Health</div><div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">Semrush audit score vs top 10% (92%)</div></div><div style="font-size:1.6rem;font-weight:800;color:var(--amber)">72<span style="font-size:0.8rem;color:var(--muted)">/100</span></div></div><div class="progress-bar"><div class="fill" style="width:72%;background:var(--amber)"></div></div></div>
+      <div class="card" style="padding:1rem 1.25rem"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem"><div><div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Site Speed</div><div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">GTmetrix C &middot; 8.28MB &middot; 36.1s load</div></div><div style="font-size:1.6rem;font-weight:800;color:var(--amber)">64<span style="font-size:0.8rem;color:var(--muted)">/100</span></div></div><div class="progress-bar"><div class="fill" style="width:64%;background:var(--amber)"></div></div></div>
+      <div class="card" style="padding:1rem 1.25rem"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem"><div><div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Keyword Visibility</div><div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">#1 on brand; page 2&ndash;3 on Albany money terms</div></div><div style="font-size:1.6rem;font-weight:800;color:var(--amber)">45<span style="font-size:0.8rem;color:var(--muted)">/100</span></div></div><div class="progress-bar"><div class="fill" style="width:45%;background:var(--amber)"></div></div></div>
+      <div class="card" style="padding:1rem 1.25rem"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem"><div><div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Content Strategy</div><div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">Model pages exist; no blog, thin text, dup meta</div></div><div style="font-size:1.6rem;font-weight:800;color:var(--amber)">42<span style="font-size:0.8rem;color:var(--muted)">/100</span></div></div><div class="progress-bar"><div class="fill" style="width:42%;background:var(--amber)"></div></div></div>
+      <div class="card" style="padding:1rem 1.25rem"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem"><div><div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Local SEO</div><div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">Elite reviews (4.8/2,496); citation &amp; listing gaps</div></div><div style="font-size:1.6rem;font-weight:800;color:var(--amber)">58<span style="font-size:0.8rem;color:var(--muted)">/100</span></div></div><div class="progress-bar"><div class="fill" style="width:58%;background:var(--amber)"></div></div></div>
+      <div class="card" style="padding:1rem 1.25rem"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem"><div><div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Competitive Position</div><div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">Mohawk 4.1x keywords; fewest top-3 of 5 dealers</div></div><div style="font-size:1.6rem;font-weight:800;color:var(--red)">35<span style="font-size:0.8rem;color:var(--muted)">/100</span></div></div><div class="progress-bar"><div class="fill" style="width:35%;background:var(--red)"></div></div></div>
+      <div class="card" style="padding:1rem 1.25rem"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem"><div><div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Link Authority</div><div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">Semrush AS 22 &middot; reputable but trailing; &darr; trend</div></div><div style="font-size:1.6rem;font-weight:800;color:var(--amber)">45<span style="font-size:0.8rem;color:var(--muted)">/100</span></div></div><div class="progress-bar"><div class="fill" style="width:45%;background:var(--amber)"></div></div></div>
+      <div class="card" style="padding:1rem 1.25rem"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem"><div><div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">AI Search Readiness</div><div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">AI Health 82%; minor llms.txt / markup issues</div></div><div style="font-size:1.6rem;font-weight:800;color:var(--green)">78<span style="font-size:0.8rem;color:var(--muted)">/100</span></div></div><div class="progress-bar"><div class="fill" style="width:78%;background:var(--green)"></div></div></div>
+    </div>
+  </div>
+  <div style="display:flex;gap:2rem;margin-top:1.5rem;justify-content:center">
+    <div style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--muted)"><div style="width:12px;height:12px;border-radius:3px;background:var(--green)"></div> 70&ndash;100 Strong</div>
+    <div style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--muted)"><div style="width:12px;height:12px;border-radius:3px;background:var(--amber)"></div> 40&ndash;69 Needs Improvement</div>
+    <div style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--muted)"><div style="width:12px;height:12px;border-radius:3px;background:var(--red)"></div> 0&ndash;39 Critical</div>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
+<!-- ===== 01 WEBSITE PERFORMANCE ===== -->
+<section>
+  <div class="section-header"><div class="section-number">01</div><h2 class="section-title">Website Performance</h2></div>
+  <div class="card-grid cols-4" style="margin-bottom:1rem">
+    <div class="card">
+      <div class="card-label"><span class="dot amber"></span> Platform</div>
+      <div class="big-stat warning" style="font-size:2rem">Dealer.com</div>
+      <div class="stat-sub">Cox Automotive (DDC) &middot; capable, but limited SEO control</div>
+    </div>
+    <div class="card">
+      <div class="card-label"><span class="dot amber"></span> Pages Crawled</div>
+      <div class="big-stat warning">295</div>
+      <div class="stat-sub">87 blocked &middot; 186 with issues &middot; 12 broken</div>
+    </div>
+    <div class="card">
+      <div class="card-label"><span class="dot amber"></span> GTmetrix Grade</div>
+      <div style="display:flex;align-items:baseline;gap:0.75rem"><div class="big-stat warning">C</div><div style="font-size:0.75rem;color:var(--muted)">Perf <strong style="color:var(--amber)">64%</strong> &middot; Struct <strong>78%</strong></div></div>
+      <div class="stat-sub" style="margin-top:0.5rem">8.28&nbsp;MB &middot; 425 requests &middot; 36.1s fully loaded</div>
+    </div>
+    <div class="card">
+      <div class="card-label"><span class="dot amber"></span> Security / Schema</div>
+      <div class="big-stat success">HTTPS</div>
+      <div class="stat-sub">Active &middot; but <strong style="color:var(--red)">54 pages</strong> with structured-data errors</div>
+    </div>
+  </div>
+  <div class="card-grid cols-2">
+    <div class="card">
+      <div class="card-label"><span class="dot red"></span> Top Issues &middot; <span class="badge red">165 errors</span> <span class="badge amber">659 warnings</span></div>
+      <div class="issue-item"><div class="issue-icon error">!</div><div><strong>70 duplicate meta descriptions</strong> + 4 duplicate titles &mdash; dilutes keyword targeting</div></div>
+      <div class="issue-item"><div class="issue-icon error">!</div><div><strong>54 pages with invalid structured data</strong> &mdash; breaks Honda inventory rich results</div></div>
+      <div class="issue-item"><div class="issue-icon error">!</div><div>13 broken internal links + 12 4xx errors &mdash; dead ends hurt crawl &amp; UX</div></div>
+      <div class="issue-item"><div class="issue-icon warn">!</div><div>8.28&nbsp;MB page weight, 5.6&nbsp;MB of it JavaScript &mdash; 36s to fully load on mobile</div></div>
+      <div class="issue-item"><div class="issue-icon warn">!</div><div>184 pages with thin text-to-HTML ratio; 51 pages have multiple H1 tags</div></div>
+    </div>
+    <div class="card">
+      <div class="card-label"><span class="dot amber"></span> Semrush Site Health</div>
+      <div style="display:flex;align-items:center;gap:2rem">
+        <div><div class="big-stat warning" style="font-size:3.5rem">72%</div><div class="stat-sub">vs Top 10%: <strong style="color:var(--green)">92%</strong></div></div>
+        <div style="flex:1">
+          <div style="margin-bottom:0.5rem;font-size:0.8rem"><strong>Errors:</strong> <span style="color:var(--red);font-weight:700">165</span> <span style="font-size:0.7rem;color:var(--muted)">&mdash; meta, markup, links</span></div>
+          <div style="margin-bottom:0.5rem;font-size:0.8rem"><strong>Warnings:</strong> <span style="color:var(--amber);font-weight:700">659</span> <span style="font-size:0.7rem;color:var(--muted)">&mdash; thin text, params, ALT</span></div>
+          <div style="margin-bottom:0.5rem;font-size:0.8rem"><strong>AI Search Health:</strong> <span style="color:var(--green);font-weight:700">82%</span> <span style="font-size:0.7rem;color:var(--muted)">&mdash; bright spot; 161 minor issues</span></div>
+          <div style="font-size:0.8rem"><strong>Authority:</strong> <span style="color:var(--amber);font-weight:700">22</span> <span style="font-size:0.7rem;color:var(--muted)">&mdash; 457 ref. domains, 1.9K backlinks</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
+<!-- ===== 02 KEYWORDS & TRAFFIC ===== -->
+<section>
+  <div class="section-header"><div class="section-number">02</div><h2 class="section-title">Keywords &amp; Traffic</h2></div>
+  <div class="card-grid cols-3" style="margin-bottom:1rem">
+    <div class="card"><div class="card-label"><span class="dot blue"></span> Keywords</div><div class="big-stat neutral">~1,900</div><div class="stat-sub">Down from a ~50,000-keyword peak in 2019&ndash;2020 (Semrush all-time)</div></div>
+    <div class="card"><div class="card-label"><span class="dot blue"></span> Organic Traffic</div><div class="big-stat neutral">~3,000<span style="font-size:0.9rem;color:var(--muted);font-weight:600"> /mo</span></div><div class="stat-sub">~$3,100/mo in equivalent ad value</div></div>
+    <div class="card"><div class="card-label"><span class="dot blue"></span> Authority Score</div><div class="big-stat neutral">22 <span class="badge amber" style="font-size:0.6rem;vertical-align:middle">AVERAGE</span></div><div class="stat-sub">457 ref. domains &middot; 1.9K backlinks &middot; slight &darr; trend</div></div>
+  </div>
+  <div class="card-grid cols-2" style="margin-bottom:1rem">
+    <div class="card">
+      <div class="card-label"><span class="dot amber"></span> Top Keywords by Traffic</div>
+      <table>
+        <thead><tr><th>Keyword</th><th>Position</th><th>Volume</th><th>Traffic %</th></tr></thead>
+        <tbody>
+          <tr><td>rensselaer honda <span class="badge" style="background:#FFEBEE;color:#C41E1E;font-size:0.65rem">BRAND</span></td><td>1</td><td>2,900</td><td>23.86%</td></tr>
+          <tr><td>troy honda <span class="badge" style="background:#E3F2FD;color:#1557B0;font-size:0.65rem">LOCAL/NAV</span></td><td>2</td><td>2,900</td><td>12.67%</td></tr>
+          <tr><td>rensselaer honda service <span class="badge" style="background:#FFEBEE;color:#C41E1E;font-size:0.65rem">BRAND</span></td><td>1</td><td>140</td><td>3.71%</td></tr>
+          <tr class="highlight"><td><strong>honda service coupons</strong> <span class="badge" style="background:#E8F5E9;color:#1B7A3D;font-size:0.65rem">NON-BRAND</span></td><td>8</td><td>4,400</td><td>3.18%</td></tr>
+          <tr><td>honda of troy <span class="badge" style="background:#E3F2FD;color:#1557B0;font-size:0.65rem">LOCAL/NAV</span></td><td>3</td><td>590</td><td>1.26%</td></tr>
+          <tr><td>honda albany <span class="badge" style="background:#E8F5E9;color:#1B7A3D;font-size:0.65rem">NON-BRAND</span></td><td>6</td><td>590</td><td>0.46%</td></tr>
+        </tbody>
+      </table>
+      <div style="font-size:0.78rem;color:var(--muted);font-style:italic;margin-top:0.75rem">"honda service coupons" pulls 4,400 searches/mo &mdash; yet you sit at #8, the bottom of page 1. One optimized service-specials page could own it.</div>
+    </div>
+    <div class="card">
+      <div class="card-label"><span class="dot amber"></span> Branded vs Non-Branded</div>
+      <div style="display:flex;gap:2rem;align-items:center;margin-bottom:1rem">
+        <div><div class="big-stat sm" style="color:var(--maroon)">~60%</div><div style="font-size:0.75rem;color:var(--maroon);font-weight:600">Branded / Navigational</div></div>
+        <div><div class="big-stat sm" style="color:var(--amber)">~40%</div><div style="font-size:0.75rem;color:var(--amber);font-weight:600">Non-Branded Discovery</div></div>
+      </div>
+      <div class="share-bar"><div style="width:60%;background:var(--maroon)">BRANDED ~60%</div><div style="width:40%;background:var(--amber)">~40%</div></div>
+      <div style="font-size:0.78rem;color:var(--text);margin-top:0.75rem">Your two biggest traffic sources &mdash; <strong>"rensselaer honda" and "troy honda"</strong> &mdash; are essentially your own name, together <strong style="color:var(--maroon)">36.5% of all organic traffic</strong>.</div>
+      <div style="margin-top:1rem;padding:0.85rem 1rem;background:var(--amber-light);border-radius:8px;font-size:0.8rem;color:var(--text)">The ~40% that <em>is</em> non-branded skews to low-value model-research terms (CR-V trims, Civic specs) &mdash; <strong>not</strong> the high-intent "albany honda" purchase searches that create new customers. That's the gap.</div>
+    </div>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
+<!-- ===== 03 SEO CONTENT ===== -->
+<section>
+  <div class="section-header"><div class="section-number">03</div><h2 class="section-title">SEO Content</h2></div>
+  <div class="card-grid cols-2" style="margin-bottom:1rem">
+    <div class="card">
+      <div class="card-label"><span class="dot amber"></span> Heading Structure</div>
+      <div class="header-tree">
+        <div><span class="tag h1">&lt;H1&gt;</span> Rensselaer Honda</div>
+        <div class="indent"><span class="tag h2">&lt;H2&gt;</span> Welcome to Rensselaer Honda</div>
+        <div class="indent"><span class="tag h2">&lt;H2&gt;</span> New Inventory</div>
+        <div class="indent"><span class="tag h2">&lt;H2&gt;</span> Pre-Owned Inventory</div>
+        <div class="indent"><span class="tag h2">&lt;H2&gt;</span> Schedule Service</div>
+      </div>
+      <div style="margin-top:0.75rem;font-size:0.78rem;color:var(--muted);font-style:italic">The homepage H1 is just the dealer name &mdash; a branded signal. It should target intent, e.g. "Honda Dealer in Albany &amp; the Capital Region." Across the site, <strong>51 pages carry multiple H1 tags</strong> and 2 have none, confusing Google's topic signal.</div>
+    </div>
+    <div class="card">
+      <div class="card-label"><span class="dot green"></span> Model / Research Pages</div>
+      <div style="font-weight:700;color:var(--green);margin-bottom:0.75rem">Model landing pages built &#10003;</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.3rem;font-size:0.82rem">
+        <div>&bull; Honda Prologue</div><div>&bull; Honda CR-V</div>
+        <div>&bull; Honda Accord</div><div>&bull; Honda Civic</div>
+        <div>&bull; Honda Pilot</div><div>&bull; Honda Passport</div>
+        <div>&bull; CR-V Hybrid</div><div>&bull; Accord Hybrid</div>
+      </div>
+      <div style="margin-top:0.75rem;font-size:0.78rem;color:var(--muted);font-style:italic">The model-page structure is a real asset &mdash; but pages are thin (184 flagged low text-to-HTML) and many share <strong>duplicate meta descriptions</strong>, so they compete with each other instead of ranking.</div>
+    </div>
+  </div>
+  <div class="card-grid cols-2">
+    <div class="card" style="border-left: 3px solid var(--red)">
+      <div class="card-label"><span class="dot red"></span> Consistent Publishing</div>
+      <div class="big-stat sm danger">No Blog Found</div>
+      <div class="stat-sub">No content engine producing non-branded, locally-relevant articles. This is the single biggest reason discovery traffic skews branded &mdash; nothing is pulling in new Capital Region shoppers.</div>
+    </div>
+    <div class="card" style="border-left: 3px solid var(--red)">
+      <div class="card-label"><span class="dot red"></span> Missing Content Opportunities</div>
+      <div style="font-size:0.82rem;display:flex;flex-direction:column;gap:0.4rem">
+        <div>&rarr; No city/area pages &mdash; Albany, Latham, Schenectady, Saratoga all un-targeted</div>
+        <div>&rarr; No lease-deals content ("car lease deals albany ny," "lease deals albany ny")</div>
+        <div>&rarr; "honda service coupons" (4,400/mo) has no optimized service-specials page</div>
+        <div>&rarr; No blog targeting non-branded model comparisons &amp; buyer questions</div>
+        <div>&rarr; Thin model pages need depth, unique copy, and unique meta</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
+<!-- ===== 04 LOCAL SEO ===== -->
+<section>
+  <div class="section-header"><div class="section-number">04</div><h2 class="section-title">Local SEO</h2></div>
+  <div class="card-grid cols-4" style="margin-bottom:1rem">
+    <div class="card">
+      <div class="card-label"><span class="dot green"></span> NAP Audit</div>
+      <div style="font-size:0.82rem;line-height:1.8"><strong>Name:</strong> Rensselaer Honda<br><strong>Address:</strong> 770 Hoosick Rd, Troy, NY 12180<br><strong>Phone:</strong> (518) 279-1171<br><strong>URL:</strong> rensselaerhonda.com</div>
+    </div>
+    <div class="card" style="border-left: 3px solid var(--green)">
+      <div class="card-label"><span class="dot green"></span> Google Reviews</div>
+      <div style="display:flex;align-items:baseline;gap:0.5rem"><div class="big-stat" style="color:var(--maroon)">4.8</div><div style="color:var(--amber);font-size:1.2rem">&#9733;&#9733;&#9733;&#9733;<span style="opacity:0.6">&#9733;</span></div></div>
+      <div class="stat-sub"><strong>2,496 reviews</strong> &middot; elite reputation, top-tier volume</div>
+    </div>
+    <div class="card" style="border-left: 3px solid var(--amber)">
+      <div class="card-label"><span class="dot amber"></span> Online Presence</div>
+      <div class="big-stat warning">Fair</div>
+      <div class="stat-sub"><strong>12 / 25</strong> listings with issues, missing, or unreachable (Semrush Local)</div>
+    </div>
+    <div class="card" style="border-left: 3px solid var(--red)">
+      <div class="card-label"><span class="dot red"></span> Listings Status</div>
+      <div style="font-size:0.82rem;line-height:1.7"><strong>GBP:</strong> <span style="color:var(--green)">Active (4.8&#9733;)</span><br><strong>Bing:</strong> <span style="color:var(--red)">Not present</span><br><strong>Apple:</strong> <span style="color:var(--red)">Unreachable</span><br><strong>Opendi:</strong> <span style="color:var(--red)">Wrong business</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-label"><span class="dot amber"></span> The Local SEO Problem, in One Paragraph</div>
+    <p style="font-size:0.92rem;line-height:1.7">Rensselaer Honda has one of the strongest reputations of any Honda store in the Capital Region &mdash; <strong style="color:var(--maroon)">4.8 stars across 2,496 reviews</strong>. That is a genuine competitive moat. But the signals that turn reputation into local-pack and organic dominance are leaking: <strong>Bing Places is not listed at all</strong>, <strong>Apple Business Connect is unreachable</strong>, and on Opendi the business is published as <strong style="color:var(--red)">"Safe Harbors" at the wrong address with a wrong phone number (508-279-1171 instead of 518)</strong> &mdash; an active NAP conflict that erodes trust with search engines. In total, <strong>12 of 25 scanned directories</strong> need attention. The reviews already beat most competitors; cleaning up citations and claiming the missing platforms is among the fastest, highest-leverage wins available &mdash; but the bigger prize is the website ranking for "albany honda" so that reputation actually gets seen.</p>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
+<!-- ===== 05 YOUR MARKET GAP ===== -->
+<section>
+  <div class="section-header"><div class="section-number">05</div><h2 class="section-title">Your Market Gap</h2></div>
+  <div class="gap-hero">
+    <div class="gap-hero-card"><div class="number" style="color:var(--maroon)">6,198</div><div class="label">Mohawk's Keywords</div><div class="sub">the market leader's footprint &mdash; <strong>4.1x</strong> your 1,495</div></div>
+    <div class="gap-hero-card"><div class="number" style="color:var(--red)">50</div><div class="label">Your Keywords in Google's Top 3</div><div class="sub">the fewest of any Capital Region Honda dealer &mdash; and most are your own name</div></div>
+    <div class="gap-hero-card"><div class="number" style="color:var(--red)">#21</div><div class="label">Your Rank for "albany honda"</div><div class="sub">1,600 searches/mo; Mohawk sits at #6, Keeler at #7</div></div>
+  </div>
+  <div class="card-grid cols-2">
+    <div class="card">
+      <div class="card-label"><span class="dot red"></span> What This Means</div>
+      <p style="font-size:0.9rem;margin-bottom:0.75rem">The Capital Region is home to roughly <strong>1.1 million people</strong>, and every month thousands search for a Honda without typing any dealer's name &mdash; "albany honda" (1,600), "honda dealers albany ny," "honda lease deals." Those are the searches that create <em>new</em> customers.</p>
+      <p style="font-size:0.9rem;margin-bottom:0.75rem">Mohawk Honda ranks for <strong style="color:var(--maroon)">6,198 keywords to your 1,495</strong> and shows up on page 1 for the terms that matter, while you sit at <strong style="color:var(--red)">#21 for "albany honda."</strong></p>
+      <p style="font-size:0.9rem;margin-bottom:0.75rem">You rank in Google's top 3 for just <strong style="color:var(--red)">50 keywords</strong> &mdash; the fewest of the five dealers &mdash; and most of those are your own brand name.</p>
+      <p style="font-size:0.95rem;font-weight:700;color:var(--green);margin-top:1rem">A 4.8-star store with 2,496 reviews should be the default Honda choice in Albany. Right now, the website is the only thing standing in the way.</p>
+    </div>
+    <div class="card">
+      <div class="card-label"><span class="dot blue"></span> Keyword Footprint by Dealer</div>
+      <div class="rank-bar winner"><span class="name"><strong>Mohawk Honda</strong> (Schenectady)</span><span class="score" style="color:var(--green)">6,198</span></div>
+      <div class="rank-bar neutral"><span class="name">Keeler Honda (Latham)</span><span class="score">2,287</span></div>
+      <div class="rank-bar neutral"><span class="name">Saratoga Honda</span><span class="score">1,597</span></div>
+      <div class="rank-bar loser"><span class="name"><strong>Rensselaer Honda</strong> (You)</span><span class="score" style="color:var(--red)">1,495</span></div>
+      <div class="rank-bar neutral"><span class="name">Lia Honda of Albany</span><span class="score">1,224</span></div>
+      <div style="margin-top:0.75rem;font-size:0.78rem;color:var(--muted);font-style:italic">Total organic keywords ranked in Google's top 100 (Semrush keyword gap, Jun 2026).</div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:1rem">
+    <div class="card-label"><span class="dot blue"></span> Competitive Landscape</div>
+    <table>
+      <thead><tr><th>Dealer</th><th>Total Keywords</th><th>Top-3</th><th>Top-10</th><th>Share of Cluster</th></tr></thead>
+      <tbody>
+        <tr><td>Mohawk Honda (Schenectady)</td><td>6,198</td><td>238</td><td>933</td><td>48.4%</td></tr>
+        <tr><td>Keeler Honda (Latham)</td><td>2,287</td><td>132</td><td>705</td><td>17.9%</td></tr>
+        <tr><td>Saratoga Honda</td><td>1,597</td><td>97</td><td>357</td><td>12.5%</td></tr>
+        <tr class="highlight"><td>Rensselaer Honda (You)</td><td>1,495</td><td>50</td><td>336</td><td>11.7%</td></tr>
+        <tr><td>Lia Honda of Albany</td><td>1,224</td><td>106</td><td>179</td><td>9.5%</td></tr>
+      </tbody>
+    </table>
+    <div style="margin-top:1rem">
+      <div class="card-label">Keyword Footprint Share</div>
+      <div class="share-bar" style="height:32px;font-size:0.72rem">
+        <div style="width:48.4%;background:#7B1818">MOHAWK 48%</div>
+        <div style="width:17.9%;background:#2E8B3A">KEELER 18%</div>
+        <div style="width:12.5%;background:#E67E00">SARATOGA 13%</div>
+        <div style="width:11.7%;background:#1976D2">YOU 12%</div>
+        <div style="width:9.5%;background:#757575">LIA 9%</div>
+      </div>
+      <div style="font-size:0.78rem;margin-top:0.75rem;color:var(--text)">Your own Semrush profile: <strong>Authority Score 22</strong> &middot; <strong>~3,000</strong> organic visits/mo &middot; <strong>1.9K</strong> backlinks from <strong>457</strong> referring domains. The backlink profile is reputable &mdash; <strong style="color:var(--maroon)">this gap is about content and rankings, not authority.</strong></div>
+    </div>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
+<!-- ===== 06 TOP KEYWORD OPPORTUNITIES ===== -->
+<section>
+  <div class="section-header"><div class="section-number">06</div><h2 class="section-title">Your Top Keyword Opportunities</h2></div>
+  <p style="font-size:0.85rem;color:var(--muted);font-style:italic;margin-bottom:1.5rem">High-intent Capital Region Honda searches you should own. You already rank for most of these &mdash; on page 2 or 3, where almost no one clicks. Combined, they represent roughly <strong style="color:var(--maroon)">4,800 searches every month</strong> going mostly to Mohawk, Keeler, and Lia.</p>
+  <div class="card-grid cols-2-1">
+    <div class="card">
+      <table>
+        <thead><tr><th>Keyword</th><th>Vol</th><th>KD</th><th>CPC</th><th>Intent</th><th>You Rank</th><th>Priority</th></tr></thead>
+        <tbody>
+          <tr><td><strong>albany honda</strong></td><td>1,600</td><td>29</td><td>$1.39</td><td>Commercial</td><td style="color:var(--red);font-weight:700">#21</td><td><span class="badge green">High</span></td></tr>
+          <tr><td><strong>honda albany ny</strong></td><td>590</td><td>35</td><td>$0.96</td><td>Commercial</td><td style="color:var(--amber);font-weight:700">#5</td><td><span class="badge green">High</span></td></tr>
+          <tr><td><strong>honda albany</strong></td><td>590</td><td>20</td><td>$1.24</td><td>Commercial</td><td style="color:var(--amber);font-weight:700">#6</td><td><span class="badge green">High</span></td></tr>
+          <tr><td><strong>honda dealers albany ny</strong></td><td>320</td><td>18</td><td>$1.20</td><td>Commercial</td><td style="color:var(--amber);font-weight:700">#6</td><td><span class="badge green">High</span></td></tr>
+          <tr><td>honda dealership albany ny</td><td>320</td><td>34</td><td>$1.20</td><td>Navigational</td><td style="color:var(--amber);font-weight:700">#5</td><td><span class="badge green">High</span></td></tr>
+          <tr><td>dealerships in albany ny</td><td>320</td><td>59</td><td>$2.28</td><td>Commercial</td><td style="color:var(--red);font-weight:700">&mdash;</td><td><span class="badge green">High</span></td></tr>
+          <tr><td>honda of albany</td><td>210</td><td>18</td><td>$1.39</td><td>Navigational</td><td style="color:var(--red);font-weight:700">#15</td><td><span class="badge green">High</span></td></tr>
+          <tr><td>albany honda dealerships</td><td>210</td><td>29</td><td>$1.37</td><td>Commercial</td><td style="color:var(--amber);font-weight:700">#7</td><td><span class="badge amber">Med</span></td></tr>
+          <tr><td>honda car dealers albany ny</td><td>170</td><td>38</td><td>$1.20</td><td>Commercial</td><td style="color:var(--amber);font-weight:700">#6</td><td><span class="badge amber">Med</span></td></tr>
+          <tr><td>honda latham ny</td><td>170</td><td>33</td><td>$1.17</td><td>Navigational</td><td style="color:var(--red);font-weight:700">#11</td><td><span class="badge amber">Med</span></td></tr>
+          <tr><td><strong>car lease deals albany ny</strong></td><td>110</td><td>7</td><td>$3.48</td><td>Commercial</td><td style="color:var(--red);font-weight:700">&mdash;</td><td><span class="badge green">High</span></td></tr>
+          <tr><td>honda in albany</td><td>90</td><td>15</td><td>$1.72</td><td>Commercial</td><td style="color:var(--red);font-weight:700">#11</td><td><span class="badge amber">Med</span></td></tr>
+          <tr><td>honda dealer schenectady</td><td>50</td><td>23</td><td>$1.64</td><td>Navigational</td><td style="color:var(--red);font-weight:700">&mdash;</td><td><span class="badge amber">Med</span></td></tr>
+          <tr><td>lease deals albany ny</td><td>50</td><td>0</td><td>$3.95</td><td>Commercial</td><td style="color:var(--red);font-weight:700">&mdash;</td><td><span class="badge amber">Med</span></td></tr>
+        </tbody>
+      </table>
+      <div style="font-size:0.75rem;color:var(--muted);font-style:italic;margin-top:0.75rem">KD = keyword difficulty (lower = easier). Note "lease deals albany ny" (KD 0) and "car lease deals albany ny" (KD 7): high-value, low-difficulty terms you don't rank for at all.</div>
+    </div>
+    <div class="card" style="display:flex;flex-direction:column;gap:1.5rem">
+      <div>
+        <div class="card-label"><span class="dot green"></span> Page &rarr; Keyword Map</div>
+        <div style="font-size:0.8rem;line-height:1.9">
+          <strong>Homepage</strong> &rarr; albany honda<br>
+          <strong>/honda-dealer-albany</strong> &rarr; honda dealers albany ny<br>
+          <strong>/latham-honda</strong> &rarr; honda latham ny, latham honda<br>
+          <strong>/schenectady</strong> &rarr; honda dealer schenectady<br>
+          <strong>/lease-specials</strong> &rarr; car lease deals albany ny<br>
+          <strong>Service Specials</strong> &rarr; honda service coupons<br>
+          <strong>Blog</strong> &rarr; model comparisons &amp; long-tail
+        </div>
+      </div>
+      <div style="padding:1rem;background:var(--green-light);border-radius:8px">
+        <div style="font-size:0.85rem;font-weight:700;color:var(--green);margin-bottom:0.25rem">The opportunity</div>
+        <div style="font-size:0.82rem;color:var(--text)">Most of these terms are low-to-moderate difficulty and you already rank in the top 20. Moving from page 2&ndash;3 to page 1 is exactly what a focused content + on-page program delivers &mdash; and your 4.8&#9733; reputation gives you an edge competitors can't buy.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
+<!-- ===== 07 HOW ABSTRAKT CLOSES THE GAP ===== -->
+<section>
+  <div class="section-header"><div class="section-number">07</div><h2 class="section-title">How Abstrakt Closes the Gap</h2></div>
+  <p style="font-size:0.95rem;color:var(--text);margin-bottom:2rem;max-width:900px">You don't need a new website &mdash; you're on Dealer.com, a Honda-approved platform, and a rebuild isn't the answer. You need to turn an elite reputation into Capital Region search visibility. That comes from three SEO disciplines, delivered by one team under one roof.</p>
+  <div class="plan-grid">
+    <div class="plan-card">
+      <div class="plan-card-header"><div class="step">1</div><div class="step-title">Technical &amp; On-Page SEO</div></div>
+      <div class="plan-card-body">
+        <h4>Fix What's Quietly Holding You Back</h4>
+        <p style="font-size:0.82rem;color:var(--red);font-weight:600;margin-bottom:0.75rem">165 errors and 659 warnings are diluting your rankings &mdash; most fixable on your current platform.</p>
+        <ul>
+          <li>Resolve 70 duplicate meta descriptions, 4 duplicate titles, 13 broken links and 12 4xx errors</li>
+          <li>Repair 54 pages of invalid structured data so Honda inventory earns rich results</li>
+          <li>Rewrite titles, meta and H1s around Capital Region target keywords (fix 51 multi-H1 pages)</li>
+          <li>Add valid LocalBusiness / AutoDealer &amp; Vehicle schema markup</li>
+          <li>Performance roadmap to cut the 8.28&nbsp;MB / 36s load (JS, images, CDN)</li>
+          <li>AI-search readiness: fix llms.txt, optimize flagged pages, unblock Google-Extended</li>
+        </ul>
+        <div class="callout">No rebuild required &mdash; this is cleanup and optimization on Dealer.com.</div>
+      </div>
+    </div>
+    <div class="plan-card">
+      <div class="plan-card-header"><div class="step">2</div><div class="step-title">SEO Content</div></div>
+      <div class="plan-card-body">
+        <h4>The Engine That Outranks Mohawk</h4>
+        <p style="font-size:0.82rem;margin-bottom:0.75rem">Content is how you stop sitting at #21 for "albany honda" and start owning the Capital Region's non-branded searches:</p>
+        <ul>
+          <li><strong>City / area pages</strong> &mdash; Albany, Latham, Schenectady, and Saratoga-area Honda pages</li>
+          <li><strong>3,000+ words/month</strong> targeting terms like "honda dealers albany ny" and "car lease deals albany ny"</li>
+          <li><strong>Service &amp; lease content</strong> &mdash; claim "honda service coupons" (4,400/mo) and high-CPC lease terms</li>
+          <li><strong>A real blog</strong> &mdash; model comparisons and buyer questions for non-branded discovery</li>
+          <li><strong>Deepen thin model pages</strong> with unique copy and unique meta so they stop competing</li>
+        </ul>
+        <div class="callout">Organic momentum builds over 3&ndash;6 months. Abstrakt clients average 3.55x ROI.</div>
+      </div>
+    </div>
+    <div class="plan-card">
+      <div class="plan-card-header"><div class="step">3</div><div class="step-title">Local SEO</div></div>
+      <div class="plan-card-body">
+        <h4>Turn 2,496 Reviews Into Local Dominance</h4>
+        <p style="font-size:0.82rem;color:var(--green);font-weight:600;margin-bottom:0.5rem">Your 4.8&#9733; reputation already beats most competitors &mdash; let's make Google show it.</p>
+        <ul>
+          <li><strong>GBP optimization</strong> &mdash; categories, services, posts, Q&amp;A, photos, attributes</li>
+          <li><strong>Citation cleanup</strong> &mdash; fix the Opendi "Safe Harbors" / 508 phone error; standardize NAP across 25+ directories</li>
+          <li><strong>Claim missing platforms</strong> &mdash; Bing Places &amp; Apple Business Connect</li>
+          <li><strong>Review-velocity program</strong> &mdash; push 4.8 &rarr; 4.9 and widen the lead</li>
+          <li><strong>Local landing pages</strong> tied to your Google Business Profile</li>
+        </ul>
+        <div class="callout">Citation &amp; listing fixes are among the fastest, highest-leverage wins available.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
+<!-- ===== 08 RECOMMENDED SOLUTION (NO PRICING) ===== -->
+<section>
+  <div class="section-header"><div class="section-number">08</div><h2 class="section-title">Recommended Solution</h2></div>
+  <div class="card-grid cols-2" style="margin-bottom:1.5rem">
+    <div class="card" style="border:2px solid var(--maroon);position:relative">
+      <div style="position:absolute;top:-1px;right:1.5rem;background:var(--maroon);color:white;font-size:0.65rem;font-weight:700;padding:0.25rem 0.75rem;border-radius:0 0 6px 6px;letter-spacing:0.08em;text-transform:uppercase">Recommended</div>
+      <div class="card-label"><span class="dot green"></span> Recommended Engagement &mdash; SEO Growth Program</div>
+      <p style="font-size:0.85rem;font-weight:600;color:var(--text);margin:0.5rem 0 1rem">A focused organic program built for a franchised dealer on Dealer.com &mdash; content, technical, and local working together. No rebuild.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;font-size:0.82rem">
+        <div style="padding:0.4rem 0;border-bottom:1px solid var(--border)">&#10003; Technical SEO cleanup (165 errors / 659 warnings)</div>
+        <div style="padding:0.4rem 0;border-bottom:1px solid var(--border)">&#10003; Title / meta / H1 optimization sitewide</div>
+        <div style="padding:0.4rem 0;border-bottom:1px solid var(--border)">&#10003; Valid LocalBusiness + Vehicle schema</div>
+        <div style="padding:0.4rem 0;border-bottom:1px solid var(--border)">&#10003; 3,000+ words of SEO content / month</div>
+        <div style="padding:0.4rem 0;border-bottom:1px solid var(--border)">&#10003; Capital Region city + area pages</div>
+        <div style="padding:0.4rem 0;border-bottom:1px solid var(--border)">&#10003; Blog / research content engine</div>
+        <div style="padding:0.4rem 0;border-bottom:1px solid var(--border)">&#10003; GBP optimization + citation cleanup</div>
+        <div style="padding:0.4rem 0;border-bottom:1px solid var(--border)">&#10003; Bing Places + Apple Business Connect setup</div>
+        <div style="padding:0.4rem 0">&#10003; Review-generation program (4.8 &rarr; 4.9)</div>
+        <div style="padding:0.4rem 0">&#10003; Dedicated account manager + reporting</div>
+      </div>
+    </div>
+    <div class="card" style="display:flex;flex-direction:column;justify-content:space-between">
+      <div>
+        <div class="card-label"><span class="dot green"></span> Why This Fits Rensselaer Honda</div>
+        <div style="font-size:0.85rem;display:flex;flex-direction:column;gap:0.75rem">
+          <div><strong style="color:var(--maroon)">You already win on reputation &mdash; now win on reach</strong><div style="color:var(--muted);font-size:0.8rem">4.8&#9733; / 2,496 reviews is a moat. The job is to rank for "albany honda" (#21 today) so new shoppers actually find you.</div></div>
+          <div><strong style="color:var(--maroon)">Close the keyword gap with Mohawk</strong><div style="color:var(--muted);font-size:0.8rem">Content + on-page lift moves you off page 2&ndash;3 for the money terms and grows your 50 top-3 keywords toward the leaders.</div></div>
+          <div><strong style="color:var(--maroon)">Fix what's quietly bleeding visibility</strong><div style="color:var(--muted);font-size:0.8rem">165 errors, an 8.28&nbsp;MB / 36s load, missing Bing &amp; Apple listings, and a wrong-business citation &mdash; all addressable on your current platform.</div></div>
+          <div><strong style="color:var(--maroon)">One team, built for dealers</strong><div style="color:var(--muted);font-size:0.8rem">Technical, content, and local SEO under one roof with a dedicated account manager &mdash; no rebuild, no juggling vendors.</div></div>
+        </div>
+      </div>
+      <div style="margin-top:1.5rem;padding:1rem;background:var(--green-light);border-radius:8px">
+        <div style="font-size:0.85rem;font-weight:700;color:var(--green);margin-bottom:0.5rem">What success looks like (12 months):</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;font-size:0.8rem;color:var(--text)">
+          <div>"albany honda": <strong>#21 &rarr; page 1</strong></div>
+          <div>Top-3 keywords: <strong>50 &rarr; 150+</strong></div>
+          <div>Non-branded visits: <strong>growing</strong></div>
+          <div>Problem listings: <strong>12 &rarr; clean</strong></div>
+          <div>Bing &amp; Apple: <strong>live</strong></div>
+          <div>Reviews: <strong>4.8 &rarr; 4.9</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="background:var(--charcoal);border-color:var(--charcoal)">
+    <div style="display:flex;align-items:center;gap:2rem;flex-wrap:wrap">
+      <div style="flex:1;min-width:300px">
+        <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:0.5rem">Why Abstrakt</div>
+        <div style="font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:0.5rem">A partner that turns search visibility into showroom traffic.</div>
+        <div style="font-size:0.85rem;color:rgba(255,255,255,0.6)">2,000+ clients, $1B+ in revenue generated, and an Inc. 5000 ten-time honoree. We build the organic engine; you keep selling cars to a steadily growing stream of Capital Region shoppers who finally find you first.</div>
+      </div>
+      <div style="display:flex;gap:1.5rem">
+        <div style="text-align:center"><div style="font-size:2rem;font-weight:800;color:var(--white)">3.55x</div><div style="font-size:0.65rem;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:0.06em">Average ROI</div></div>
+        <div style="text-align:center"><div style="font-size:2rem;font-weight:800;color:var(--white)">4.8&#9733;</div><div style="font-size:0.65rem;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:0.06em">Your Head Start</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<div style="background:var(--maroon);padding:2.5rem 3rem;text-align:center">
+  <div style="font-size:1.2rem;font-weight:800;color:var(--white);margin-bottom:0.5rem;max-width:720px;margin-left:auto;margin-right:auto">The Capital Region's car shoppers are searching every day &mdash; the dealers who own those searches will own the market for years.</div>
+  <div style="font-size:0.9rem;color:rgba(255,255,255,0.7);margin-bottom:1.5rem">The question is whether Rensselaer Honda will be one of them.</div>
+  <div style="display:inline-block;background:var(--white);color:var(--maroon);font-weight:700;padding:0.6rem 2rem;border-radius:6px;font-size:0.9rem"><a href="https://www.abstraktmg.com/contact/" style="color:var(--maroon);text-decoration:none">Schedule a Free SEO Consultation &rarr; abstraktmg.com/contact</a></div>
+  <div style="margin-top:1.5rem"><div class="amg-logo" style="width:140px;height:38px;margin:0 auto;opacity:0.5"></div></div>
+  <div style="font-size:0.7rem;color:rgba(255,255,255,0.35);margin-top:0.75rem">Prepared by Abstrakt Marketing Group &middot; June 2026 &middot; Confidential</div>
+</div>
+
+</body>
+</html>
